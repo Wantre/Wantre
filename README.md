@@ -29,6 +29,9 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-psycho-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-psycho-light.svg"><img alt="Psychopédia : site de vulgarisation en psychologie. Privé." src="assets/projet-psycho-dark.svg" width="49%"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-jeux-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-jeux-light.svg"><img alt="Jeux et mondes : prototypes Godot, Three.js et mondes VRChat sous Unity." src="assets/projet-jeux-dark.svg" width="49%"></picture>
 </p>
+<p align="center">
+  <a href="https://wantre.github.io/veilleuse/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-veilleuse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-veilleuse-light.svg"><img alt="Veilleuse : un cauchemar jouable, jeu d’horreur 3D dans le navigateur, sur PC et sur téléphone. Jouer en ligne." src="assets/projet-veilleuse-dark.svg" width="49%"></picture></a>
+</p>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img alt="Stack vérifiée dans mes projets : Python, TypeScript, JavaScript, Rust, Go, C# et .NET, C++, Java, Lua, HTML, CSS ; React, Next.js, Vite, Tailwind, Motion, Three.js, Electron, Tauri 2, Expo ; Node.js, Express, Fastify, Socket.io, SQLite, Drizzle, discord.js ; Unity, VRChat, Godot, Arduino, Raspberry Pi ; MCP, Claude, Cursor, Gemini, Ollama." src="assets/stack-dark.svg" width="100%"></picture>

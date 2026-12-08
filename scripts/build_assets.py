@@ -126,6 +126,7 @@ PROJECTS = [
  ('calame', 'démo · interface', 'Calame', 'Démo d’application bancaire façon néobanque : cartes réalistes, code de sécurité, transitions soignées.', ['Web', 'Animation'], 'démo'),
  ('cinevr', 'auto-hébergé · vitrine', 'CineVR', 'Médiathèque personnelle hébergée sur mon serveur, avec une salle de cinéma dans VRChat.', ['Python', 'Unity', 'UdonSharp'], 'voir →'),
  ('psycho', 'site · contenu', 'Psychopédia', 'Site de vulgarisation en psychologie : articles clairs, navigation par thèmes.', ['Web', 'Contenu'], 'privé'),
+ ('veilleuse', 'jeu · 3D · navigateur', 'Veilleuse', 'Un cauchemar jouable : jeu d’horreur 3D à la première personne dans le navigateur, sur PC et sur téléphone. Garde la lumière jusqu’à l’aube.', ['Three.js', 'JavaScript', 'Web Audio'], 'jouer →'),
  ('jeux', 'jeux · 3D', 'Jeux et mondes', 'Prototypes de jeux et de mondes : Godot, Three.js dans Electron, mondes et avatars VRChat sous Unity.', ['Godot', 'Three.js', 'Unity'], 'labo'),
 ]
 def motif(d, key, x, y):
@@ -178,6 +179,14 @@ def motif(d, key, x, y):
         return (f'<g clip-path="url(#{cid})"><rect x="{x}" y="{y+12}" width="72" height="40" fill="{a}" fill-opacity=".85"/>'
                 f'<g>{holes}<animateTransform attributeName="transform" type="translate" values="0 0;12 0" dur="1.6s" repeatCount="indefinite"/></g></g>'
                 f'<path d="M{x+31} {y+24} L{x+44} {y+32} L{x+31} {y+40}Z" fill="{t["panel"]}"/>')
+    if key == 'veilleuse':
+        cx, cy = x + 36, y + 28
+        gid = d.uid('vg2')
+        d.defs.append(f'<radialGradient id="{gid}"><stop offset="0" stop-color="{m}" stop-opacity=".55"/><stop offset="1" stop-color="{m}" stop-opacity="0"/></radialGradient>')
+        return (f'<circle cx="{cx}" cy="{cy}" r="30" fill="url(#{gid})"><animate attributeName="opacity" values=".7;1;.45;.9;.7" dur="5s" repeatCount="indefinite"/></circle>'
+                f'<path d="M{cx} {cy-20} c-9 0-15 6-15 14 0 6 3 9 6 12 1.5 2 2.5 3.5 2.5 6 h13 c0-2.5 1-4 2.5-6 3-3 6-6 6-12 0-8-6-14-15-14z" fill="{a}" fill-opacity=".3" stroke="{a}" stroke-width="2"/>'
+                f'<path d="M{cx-5} {cy+9} c1.5-5 2.5-9 5-9 s3.5 4 5 9" stroke="{m}" stroke-width="1.8" fill="none"/>'
+                f'<path d="M{cx-7} {cy+16} h14 M{cx-6} {cy+20} h12 M{cx-4} {cy+24} h8" stroke="{i2}" stroke-width="2" stroke-linecap="round"/>')
     if key == 'psycho':
         cx, cy = x + 36, y + 32; out = ''
         for j in range(3):
