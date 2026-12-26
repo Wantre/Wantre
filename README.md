@@ -14,22 +14,23 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img alt="" src="assets/divider-dark.svg" width="100%"></picture></p>
 
 <p align="center">
+  <a href="https://wantre.github.io/tessera/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-tessera-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-tessera-light.svg"><img alt="Tessera : un ordinateur isolé que ton IA pilote sous tes yeux, contrôle à distance par MCP et modèles locaux. Public, gratuit pour Windows : voir le site." src="assets/projet-tessera-dark.svg" width="49%"></picture></a>
   <a href="https://wantre.github.io/verriere/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-verriere-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-verriere-light.svg"><img alt="Verrière : créez des sites avec des agents IA, éditeur visuel, timeline d’animation, chat d’agents, serveur MCP de 47 outils. Public, gratuit pour Windows : voir le site." src="assets/projet-verriere-dark.svg" width="49%"></picture></a>
+</p>
+<p align="center">
   <a href="https://wantre.github.io/better-grokbot/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-better-grokbot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-better-grokbot-light.svg"><img alt="Better GrokBot : copie de Grok Bot avec rail, palette Ctrl K, barre Répond et quotas en direct. Public." src="assets/projet-better-grokbot-dark.svg" width="49%"></picture></a>
-</p>
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-jarvis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-jarvis-light.svg"><img alt="JarvisMCP : bot Discord et serveur MCP qui relient mes agents à mes outils. Privé." src="assets/projet-jarvis-dark.svg" width="49%"></picture>
+</p>
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-quant-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-quant-light.svg"><img alt="Quant Lab : laboratoire d’analyse quantitative, web, API et application Android. Privé." src="assets/projet-quant-dark.svg" width="49%"></picture>
-</p>
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-calame-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-calame-light.svg"><img alt="Calame : démo d’application bancaire façon néobanque. Démo." src="assets/projet-calame-dark.svg" width="49%"></picture>
+</p>
+<p align="center">
   <a href="https://wantre.github.io/cinevr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-cinevr-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-cinevr-light.svg"><img alt="CineVR : médiathèque personnelle auto-hébergée, avec une salle de cinéma dans VRChat. Voir la vitrine." src="assets/projet-cinevr-dark.svg" width="49%"></picture></a>
-</p>
-<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-psycho-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-psycho-light.svg"><img alt="Psychopédia : site de vulgarisation en psychologie. Privé." src="assets/projet-psycho-dark.svg" width="49%"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-jeux-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-jeux-light.svg"><img alt="Jeux et mondes : prototypes Godot, Three.js et mondes VRChat sous Unity." src="assets/projet-jeux-dark.svg" width="49%"></picture>
 </p>
 <p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-jeux-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-jeux-light.svg"><img alt="Jeux et mondes : prototypes Godot, Three.js et mondes VRChat sous Unity." src="assets/projet-jeux-dark.svg" width="49%"></picture>
   <a href="https://wantre.github.io/veilleuse/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projet-veilleuse-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projet-veilleuse-light.svg"><img alt="Veilleuse : un cauchemar jouable, jeu d’horreur 3D dans le navigateur, sur PC et sur téléphone. Jouer en ligne." src="assets/projet-veilleuse-dark.svg" width="49%"></picture></a>
 </p>
 
@@ -44,7 +45,7 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img alt="" src="assets/divider-dark.svg" width="100%"></picture></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg"><img alt="En ce moment : Verrière 0.4, Better GrokBot, profil Wantre." src="assets/now-dark.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg"><img alt="En ce moment : Tessera 0.2, Verrière 0.4, Better GrokBot." src="assets/now-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -75,5 +76,5 @@ Aucune image n’est une capture ni un service externe : chaque visuel est un SV
 </details>
 
 <p align="center">
-  <sub>Pour me joindre : une <a href="https://github.com/Wantre/Wantre/issues">issue</a> sur ce dépôt. · Sites : <a href="https://wantre.github.io/verriere/">Verrière</a> · <a href="https://wantre.github.io/better-grokbot/">Better GrokBot</a></sub>
+  <sub>Pour me joindre : une <a href="https://github.com/Wantre/Wantre/issues">issue</a> sur ce dépôt. · Sites : <a href="https://wantre.github.io/tessera/">Tessera</a> · <a href="https://wantre.github.io/verriere/">Verrière</a> · <a href="https://wantre.github.io/better-grokbot/">Better GrokBot</a></sub>
 </p>

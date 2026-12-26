@@ -57,7 +57,7 @@ def terminal(theme):
     g.append(d.text(W/2, 25, 'wantre@lyon : ~', 'M', 12, t['mute'], anchor='middle'))
     seq = [('whoami', ['wantre · développeur généraliste · région lyonnaise']),
            ('cat parcours.txt', ['freelance en informatique depuis 16 ans · bac pro ARED · 2 ans à 42 Lyon']),
-           ('ls projets/', ['verriere/  better-grokbot/  jarvis-mcp/  quant-lab/  calame/  cinevr/']),
+           ('ls projets/', ['tessera/  verriere/  better-grokbot/  jarvis-mcp/  quant-lab/  calame/  cinevr/']),
            ('wantre --focus', ['studio d’agents IA en Rust et Tauri 2, sites animés, outils MCP'])]
     T = 20.0; y = 76; tt = 0.6; cps = 13; hold = .94
     for cmd, outs in seq:
@@ -119,6 +119,7 @@ def stack(theme):
 
 # ------------------------------------------------------------------ PROJETS
 PROJECTS = [
+ ('tessera', 'app de bureau · public', 'Tessera', 'Un ordinateur isolé que ton IA pilote sous tes yeux, et que tu reprends d’un clic. Contrôle à distance par MCP, modèles locaux. Gratuit, Windows.', ['Rust', 'MCP', 'WebGL'], 'voir →'),
  ('verriere', 'app de bureau · public', 'Verrière', 'Créez des sites avec des agents IA : éditeur visuel, timeline d’animation, chat d’agents et serveur MCP de 47 outils. Gratuit, Windows.', ['Rust', 'Tauri 2', 'MCP'], 'voir →'),
  ('better-grokbot', 'outil · public', 'Better GrokBot', 'Une copie de Grok Bot avec un vrai châssis : rail, palette Ctrl K, barre Répond vers d’autres IA, quotas en direct.', ['C#', 'Node.js', 'Electron'], 'voir →'),
  ('jarvis', 'bot · MCP', 'JarvisMCP', 'Bot Discord et serveur MCP qui relient mes agents à mes outils et à mes machines.', ['Python', 'Discord', 'MCP'], 'privé'),
@@ -132,6 +133,15 @@ PROJECTS = [
 def motif(d, key, x, y):
     t = d.t; b, a, m, i2 = t['braise'], t['ambre'], t['miel'], t['ink2']
     lo = t['lineo']
+    if key == 'tessera':
+        out = ''; c = 11; g_ = 3.2
+        carres = [(0, 0), (1, 0), (2, 0), (3, 0), (2, 1), (2, 2), (2, 3), (2, 4)]
+        for n, (cx_, cy_) in enumerate(carres):
+            out += (f'<rect x="{x + cx_*(c+g_):.1f}" y="{y + cy_*(c+g_):.1f}" width="{c}" height="{c}" rx="2" fill="{t["ink"]}">'
+                    f'<animate attributeName="opacity" values=".25;1;1;.25" keyTimes="0;{.08 + n*.035:.3f};.9;1" dur="7s" repeatCount="indefinite"/></rect>')
+        x1, y0, y1 = x + 4*(c+g_), y, y + c + g_
+        return out + (f'<rect x="{x1:.1f}" y="{y1:.1f}" width="{c}" height="{c}" rx="2" fill="{b}">'
+                      f'<animate attributeName="y" values="{y0};{y0};{y1:.1f};{y1:.1f};{y0}" keyTimes="0;.4;.48;.92;1" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.5 0 .3 1;0 0 1 1;.4 0 .2 1"/></rect>')
     if key == 'verriere':
         gid = d.uid('vg'); cid = d.uid('vc')
         d.defs.append(f'<linearGradient id="{gid}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{m}" stop-opacity="0"/><stop offset=".5" stop-color="{m}" stop-opacity=".55"/><stop offset="1" stop-color="{m}" stop-opacity="0"/></linearGradient>'
@@ -306,9 +316,9 @@ def now(theme):
          f'<circle cx="30" cy="31" r="5" fill="{t["braise"]}"/><circle cx="30" cy="31" r="5" fill="none" stroke="{t["braise"]}">'
          f'<animate attributeName="r" values="5;14" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" repeatCount="indefinite"/></circle>',
          d.text(46, 36, 'En ce moment', 'S', 14, t['ink'])]
-    rows = [('Verrière 0.4', 'appels d’outils natifs, réponses mot à mot, vision'),
-            ('Better GrokBot', 'site public sur GitHub Pages, prochaines versions'),
-            ('Profil Wantre', 'identité de marque et widgets générés par GitHub Actions')]
+    rows = [('Tessera 0.2', 'contrôle à distance, vraie application Windows, 3D dans la machine'),
+            ('Verrière 0.4', 'appels d’outils natifs, réponses mot à mot, vision'),
+            ('Better GrokBot', 'site public sur GitHub Pages, prochaines versions')]
     for i, (a, b) in enumerate(rows):
         y = 78 + i * 44
         g.append(f'<line x1="24" y1="{y-26}" x2="{W-24}" y2="{y-26}" stroke="{t["line"]}" stroke-opacity="{t["lineo"]}"/>')
