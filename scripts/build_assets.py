@@ -316,7 +316,7 @@ def now(theme):
          f'<circle cx="30" cy="31" r="5" fill="{t["braise"]}"/><circle cx="30" cy="31" r="5" fill="none" stroke="{t["braise"]}">'
          f'<animate attributeName="r" values="5;14" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="2.4s" repeatCount="indefinite"/></circle>',
          d.text(46, 36, 'En ce moment', 'S', 14, t['ink'])]
-    rows = [('Tessera 0.3', 'un installeur animé, et un accueil complet sans attendre la machine'),
+    rows = [('Tessera 0.4', 'tes abonnements IA sans clé, et ton IA sur le PC de l’autre'),
             ('Verrière 0.4', 'appels d’outils natifs, réponses mot à mot, vision'),
             ('Better GrokBot', 'site public sur GitHub Pages, prochaines versions')]
     for i, (a, b) in enumerate(rows):

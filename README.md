@@ -45,7 +45,7 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img alt="" src="assets/divider-dark.svg" width="100%"></picture></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg"><img alt="En ce moment : Tessera 0.3, Verrière 0.4, Better GrokBot." src="assets/now-dark.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/now-light.svg"><img alt="En ce moment : Tessera 0.4, Verrière 0.4, Better GrokBot." src="assets/now-dark.svg" width="100%"></picture>
 </p>
 
 <p align="center">
